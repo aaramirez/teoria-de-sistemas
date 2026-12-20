@@ -1,0 +1,11 @@
+# Teoría de sistemas: pensar la empresa como un sistema
+
+> La teoría de sistemas explicada para la empresa: qué es un sistema, la teoría general de Bertalanffy, existencias y flujos, ciclos de realimentación, demoras, diagramas causales, simulación con dinámica de sistemas, los arquetipos de Senge, la cibernética y la ley de la variedad requerida, el modelo de sistema viable, los sistemas blandos de Checkland, la complejidad, la teoría de restricciones, los puntos de palanca de Meadows y las herramientas y la IA con que se modelan hoy.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/teoria-de-sistemas/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/teoria-de-sistemas/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/teoria-de-sistemas/temario.md)
