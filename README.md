@@ -4,7 +4,7 @@ La teoría de sistemas explicada para la empresa: qué es un sistema, la teoría
 
 **Ver en línea:** https://aaramirez.github.io/teoria-de-sistemas/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Curso completo: 16 capítulos con laboratorios interactivos, diagramas y prácticas.
 
 | # | Capítulo |
 |---|---|

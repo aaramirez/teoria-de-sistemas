@@ -9,3 +9,34 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/teoria-de-sistemas/temario.md)
+
+## Parte 1 · Qué es un sistema
+
+- [01. Qué es un sistema](https://aaramirez.github.io/teoria-de-sistemas/01-que-es-un-sistema.md)
+- [02. De Bertalanffy a hoy](https://aaramirez.github.io/teoria-de-sistemas/02-de-bertalanffy-a-hoy.md)
+- [03. Propiedades](https://aaramirez.github.io/teoria-de-sistemas/03-propiedades-de-los-sistemas.md)
+
+## Parte 2 · La dinámica de los sistemas
+
+- [04. Existencias y flujos](https://aaramirez.github.io/teoria-de-sistemas/04-existencias-y-flujos.md)
+- [05. Realimentación](https://aaramirez.github.io/teoria-de-sistemas/05-realimentacion.md)
+- [06. Demoras y oscilación](https://aaramirez.github.io/teoria-de-sistemas/06-demoras-y-oscilacion.md)
+- [07. Diagramas causales](https://aaramirez.github.io/teoria-de-sistemas/07-diagramas-causales.md)
+- [08. Simular sistemas](https://aaramirez.github.io/teoria-de-sistemas/08-simular-sistemas.md)
+- [09. Arquetipos](https://aaramirez.github.io/teoria-de-sistemas/09-arquetipos.md)
+
+## Parte 3 · Cibernética y control
+
+- [10. Cibernética](https://aaramirez.github.io/teoria-de-sistemas/10-cibernetica.md)
+- [11. El sistema viable](https://aaramirez.github.io/teoria-de-sistemas/11-sistema-viable.md)
+
+## Parte 4 · Sistemas humanos y complejos
+
+- [12. Sistemas blandos](https://aaramirez.github.io/teoria-de-sistemas/12-sistemas-blandos.md)
+- [13. Complejidad](https://aaramirez.github.io/teoria-de-sistemas/13-complejidad.md)
+
+## Parte 5 · Intervenir los sistemas
+
+- [14. Restricciones](https://aaramirez.github.io/teoria-de-sistemas/14-restricciones.md)
+- [15. Puntos de palanca](https://aaramirez.github.io/teoria-de-sistemas/15-puntos-de-palanca.md)
+- [16. Herramientas e IA](https://aaramirez.github.io/teoria-de-sistemas/16-herramientas-e-ia.md)
